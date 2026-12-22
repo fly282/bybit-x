@@ -1,0 +1,21 @@
+# NAME: FANZA
+# AUTHOR: mined from fanza.jp cert + blackmatrix7 DMM.list
+# UPDATED: 2026-12-22
+
+# FANZA 主站/子域
+DOMAIN-SUFFIX,fanza.jp
+
+# FANZA 实际内容与账号后端
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,dmmapis.com
+DOMAIN-SUFFIX,dmmrex.com
+
+# 图片与视频分发
+DOMAIN-SUFFIX,ddo.jp
+DOMAIN-SUFFIX,videomarket.jp
+
+# DMM/FANZA 固定 IP
+IP-CIDR,125.6.189.7/32,no-resolve
+IP-CIDR,203.104.209.7/32,no-resolve

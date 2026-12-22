@@ -1,0 +1,20 @@
+# NAME: Google Antigravity Only
+# SOURCE: kelee AI.lsr + VPSDance ai-proxy-rules
+# UPDATED: 2026-12-22
+# NOTE: 仅保留公开规则中明确标注为 Antigravity 的域名
+# 不包含 accounts.google.com、Gmail、Play、YouTube 等通用 Google 服务
+
+# Antigravity 网站与 App
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+
+# Antigravity API
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+
+# 静态资源与功能开关
+DOMAIN,antigravity.static.usercontent.goog
+DOMAIN-SUFFIX,antigravity-unleash.goog

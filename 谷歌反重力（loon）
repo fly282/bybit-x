@@ -18,3 +18,12 @@ DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 # 静态资源与功能开关
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antigravity-unleash.goog
+
+#gemini推荐
+DOMAIN,aicode.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com

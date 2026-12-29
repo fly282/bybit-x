@@ -1,0 +1,25 @@
+# NAME: iFAST Global Bank
+# DESC: iFAST GB 英国数字银行 · 官网/网银/App/支付/EzRemit
+# AUTHOR: 你的GitHub账号
+# UPDATED: 2026-12-29
+# 用法（Loon [Remote Rule]）：<本文件raw链接>, 英国节点
+# 建议策略：英国节点（英国持牌银行，按 IP 归属做风控，也别和账户注册地串区）
+
+# ===== iFAST Global Bank 主域 =====
+# 一条覆盖：www / online / mobile / api / api-business / api-collection
+# api.pay / api-gws.pay / pay / bridge / communication-app / ipay-api-uk
+# igb-global-fx-public-api-gateway / sentry / static / developer / openbanking / vpn
+DOMAIN-SUFFIX,ifastgb.com
+
+# ===== EzRemit（iFAST Global Bank 旗下跨境汇款）=====
+DOMAIN-SUFFIX,ezremit.com
+DOMAIN-SUFFIX,ezremitonline.com
+
+# ===== iFAST 集团站点（集团内互转 / 客服资源，可按需删）=====
+DOMAIN-SUFFIX,ifastcorp.com
+DOMAIN-SUFFIX,ifastfinancial.com
+DOMAIN-SUFFIX,ifastfinancial.com.hk
+DOMAIN-SUFFIX,fsmone.com
+DOMAIN-SUFFIX,fsmone.com.hk
+DOMAIN-SUFFIX,ifastgp.com
+DOMAIN-SUFFIX,ifastnetwork.com
